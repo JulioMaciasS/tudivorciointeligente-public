@@ -1,0 +1,51 @@
+
+#banner{
+    background:url('/images/banner.jpg') no-repeat;
+    background-size:cover;
+    padding:70px 0 115px;
+    background-position:center center;
+}
+
+#banner-gracias{
+    background:url('/images/banner_gracias.jpg') no-repeat;
+    background-size:cover;
+    padding:70px 0 115px;
+    background-position:center center;
+}
+
+@media only screen and (max-width:639px){
+    .banner-txt p {line-height: 30px;font-size: 21px;}
+    #banner{padding: 70px 0 65px;}
+    .heading h4 {font-size: 19px;}
+    
+    }
+/*     
+        .custom-btn {
+      text-transform: uppercase;
+      display: inline-block;
+      padding: 11px 40px;
+      color: #fffffa;
+      background: #3aacaf;
+      border-color: #3aacaf !important;
+      font-family: 'MontserratSemiBold', sans-serif;
+      font-size: 18px !important;
+      transition: background-color 0.3s ease;
+    }
+    
+    .custom-btn:hover {
+      background-color: #2a8a8f;
+    }
+    
+    @media (max-width: 640px) {
+      .custom-btn {
+        padding: 8px 20px;
+        font-size: 16px !important;
+      }
+    }
+    
+    @media (min-width: 641px) and (max-width: 768px) {
+      .custom-btn {
+        padding: 10px 30px;
+        font-size: 17px !important;
+      }
+    } */
