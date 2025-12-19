@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="80" viewBox="0 0 160 80" role="img" aria-label="Horizon Legal Lab">
+  <rect width="160" height="80" rx="12" fill="#1f2937" />
+  <circle cx="28" cy="40" r="14" fill="#fbbf24" />
+  <text x="90" y="50" font-size="18" text-anchor="middle" fill="#f8fafc" font-family="Arial, sans-serif">Horizon Legal Lab</text>
+</svg>

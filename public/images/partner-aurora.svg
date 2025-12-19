@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="80" viewBox="0 0 160 80" role="img" aria-label="Aurora Projects">
+  <rect width="160" height="80" rx="12" fill="#0f172a" />
+  <rect x="12" y="12" width="24" height="24" rx="6" fill="#38bdf8" />
+  <text x="80" y="50" font-size="18" text-anchor="middle" fill="#e2e8f0" font-family="Arial, sans-serif">Aurora Projects</text>
+</svg>
